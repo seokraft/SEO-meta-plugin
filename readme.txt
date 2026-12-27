@@ -2,9 +2,9 @@
 Contributors: seokraft
 Tags: rest api, seo, headless, meta, api
 Requires at least: 5.6
-Tested up to: 6.8
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ This lightweight plugin fixes that. It registers the SEO meta keys with `show_in
 
 = Works with =
 
-* **Rank Math** — SEO title, description, focus keyword, canonical URL
+* **Rank Math** — SEO title, description, focus keyword, canonical URL, Facebook title/description, Twitter title/description
 * **Yoast SEO** — SEO title, meta description, focus keyword, canonical, Open Graph title/description/image, Twitter title/description
 * **All in One SEO (AIOSEO)** — title, description, keywords, canonical, Open Graph and Twitter fields
 
@@ -76,10 +76,16 @@ This version registers the fields for standard posts. Support for pages and cust
 
 == Changelog ==
 
+= 1.1.0 =
+* Rank Math: registers the Facebook and Twitter (X) title and description fields, so share cards can be set over the REST API.
+
 = 1.0.0 =
 * Initial release. Registers Rank Math, Yoast SEO and All in One SEO meta fields for REST API read/write access.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Adds Rank Math's social (Facebook and X) title and description fields.
 
 = 1.0.0 =
 Initial release.

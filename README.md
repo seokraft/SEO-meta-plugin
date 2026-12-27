@@ -21,16 +21,16 @@ That's it. No admin UI, no settings, no external requests, no data collection, n
 
 **From WordPress.org** (once published there): Plugins → Add New → search "SEO REST API Meta Bridge" → Install → Activate.
 
-**Manual install:**
-1. Download this repo as a ZIP (or just `seo-rest-api-meta.php`).
-2. Upload the `seo-rest-api-meta` folder to `/wp-content/plugins/`.
-3. Activate it from the Plugins menu.
+**Manual install or update:**
+1. Download [`seo-rest-api-meta.zip`](https://github.com/seokraft/SEO-meta-plugin/releases/latest/download/seo-rest-api-meta.zip) (always the latest release). Do not use GitHub's green "Code → Download ZIP" button: its folder name is different, so WordPress would install a second copy instead of updating.
+2. In WordPress go to Plugins → Add New → Upload Plugin, choose the zip and click Install Now.
+3. If an older version is installed, click "Replace current with uploaded". Then activate it if it is not active.
 
 ## Supported fields
 
 | Plugin | Fields |
 |---|---|
-| Rank Math | SEO title, description, focus keyword, canonical URL |
+| Rank Math | SEO title, description, focus keyword, canonical URL, Facebook title/description, Twitter title/description |
 | Yoast SEO | SEO title, meta description, focus keyword, canonical, Open Graph title/description/image, Twitter title/description |
 | All in One SEO | title, description, keywords, canonical, Open Graph title/description/image, Twitter title/description |
 

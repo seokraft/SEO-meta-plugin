@@ -3,7 +3,7 @@
  * Plugin Name:       SEO REST API – Meta Bridge
  * Plugin URI:        https://seokraft.io/seo-rest-api-meta
  * Description:       Exposes SEO meta fields to the WordPress REST API so they can be written when publishing posts via the API. Works with Rank Math, Yoast SEO and All in One SEO — title, description, focus keyword, canonical, Open Graph and Twitter. Ideal for headless WordPress and automation tools.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 5.6
  * Requires PHP:      7.2
  * Author:            SeoKraft
@@ -40,6 +40,11 @@ function skmb_seo_meta_keys() {
 		'rank_math_description',
 		'rank_math_focus_keyword',
 		'rank_math_canonical_url',
+		'rank_math_facebook_title',
+		'rank_math_facebook_description',
+		'rank_math_twitter_title',
+		'rank_math_twitter_description',
+		'rank_math_twitter_use_facebook',
 
 		// Yoast SEO.
 		'_yoast_wpseo_title',
